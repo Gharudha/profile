@@ -2,8 +2,8 @@
 
   <!-- Header Image / Banner (dark & mysterious) -->
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=soft&color=0A0A0A&height=220&section=header&text=LACAK&fontSize=90&fontAlignY=45&fontColor=00FF9D&desc=Code%20in%20the%20Shadows&descAlignY=65&descSize=25&descColor=00FF9D">
-    <img src="https://capsule-render.vercel.app/api?type=soft&color=0A0A0A&height=220&section=header&text=LACAK&fontSize=90&fontAlignY=45&fontColor=00FF9D&desc=Code%20in%20the%20Shadows&descAlignY=65&descSize=25&descColor=00FF9D" alt="Header">
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=soft&color=0A0A0A&height=220&section=header&text=GHARUDHA&fontSize=90&fontAlignY=45&fontColor=00FF9D&desc=Code%20in%20the%20Shadows&descAlignY=65&descSize=25&descColor=00FF9D">
+    <img src="https://capsule-render.vercel.app/api?type=soft&color=0A0A0A&height=220&section=header&text=GHARUDHA&fontSize=90&fontAlignY=45&fontColor=00FF9D&desc=Code%20in%20the%20Shadows&descAlignY=65&descSize=25&descColor=00FF9D" alt="Header">
   </picture>
 
   <h2>👁️‍🗨️ In the shadows of the code...</h2>
