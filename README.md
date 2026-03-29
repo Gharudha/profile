@@ -9,7 +9,7 @@
   <h2>👁️‍🗨️ In the shadows of the code...</h2>
 
   <!-- Typing Animation -->
-  <img src="https://readme-typing-svg.demolab.com/?lines=Full-Stack+Developer;Problem+Solver+in+the+Dark;Crafting+Digital+Realities;From+. . . .+with+Code;Always+one+step+ahead&font=Fira+Code&center=true&width=700&height=50&color=00FF9D&vCenter=true&pause=1000&size=28" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com/?lines=Full-Stack+Developer;Problem+Solver+in+the+Dark;Crafting+Digital+Realities;From+...+with+Code;Always+one+step+ahead&font=Fira+Code&center=true&width=700&height=50&color=00FF9D&vCenter=true&pause=1000&size=28" alt="Typing SVG" />
 
 </div>
 
