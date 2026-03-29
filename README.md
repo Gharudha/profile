@@ -1,9 +1,9 @@
 <div align="center">
 
-  <!-- Header Image / Banner (dark & mysterious) -->
+  <!-- Header Banner -->
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=soft&color=0A0A0A&height=220&section=header&text=GHARUDHA&fontSize=90&fontAlignY=45&fontColor=00FF9D&desc=Code%20in%20the%20Shadows&descAlignY=65&descSize=25&descColor=00FF9D">
-    <img src="https://capsule-render.vercel.app/api?type=soft&color=0A0A0A&height=220&section=header&text=GHARUDHA&fontSize=90&fontAlignY=45&fontColor=00FF9D&desc=Code%20in%20the%20Shadows&descAlignY=65&descSize=25&descColor=00FF9D" alt="Header">
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=soft&color=0A0A0A&height=220&section=header&text=LACAK&fontSize=90&fontAlignY=45&fontColor=00FF9D&desc=Code%20in%20the%20Shadows&descAlignY=65&descSize=25&descColor=00FF9D">
+    <img src="https://capsule-render.vercel.app/api?type=soft&color=0A0A0A&height=220&section=header&text=LACAK&fontSize=90&fontAlignY=45&fontColor=00FF9D&desc=Code%20in%20the%20Shadows&descAlignY=65&descSize=25&descColor=00FF9D" alt="Header">
   </picture>
 
   <h2>👁️‍🗨️ In the shadows of the code...</h2>
@@ -26,7 +26,7 @@
 - 🛠️ Saya suka membangun sistem yang **tangguh**, **aman**, dan **elegan**
 - 📡 Saat ini sedang menyelidiki dunia **distributed systems**, **cloud infrastructure**, dan **AI-assisted development**
 
-> "The quieter you become, the more you can hear." — Ram Dass
+> "The quieter you become, the more you can hear."
 
 ---
 
@@ -39,8 +39,6 @@
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-
-<!-- Tambahkan teknologi lain yang kamu kuasai -->
 
 </div>
 
@@ -67,12 +65,6 @@
 ---
 
 <div align="center">
-
-### 📬 Hubungi Saya di Dalam Bayang-bayang
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/USERNAME)
-[![Twitter/X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/USERNAME)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:email@kamu.com)
 
 **"Code never lies, comments sometimes do."**
 
