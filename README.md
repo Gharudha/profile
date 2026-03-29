@@ -2,8 +2,8 @@
 
   <!-- Header Banner -->
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=soft&color=0A0A0A&height=220&section=header&text=LACAK&fontSize=90&fontAlignY=45&fontColor=00FF9D&desc=Code%20in%20the%20Shadows&descAlignY=65&descSize=25&descColor=00FF9D">
-    <img src="https://capsule-render.vercel.app/api?type=soft&color=0A0A0A&height=220&section=header&text=LACAK&fontSize=90&fontAlignY=45&fontColor=00FF9D&desc=Code%20in%20the%20Shadows&descAlignY=65&descSize=25&descColor=00FF9D" alt="Header">
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=soft&color=0A0A0A&height=220&section=header&text=GHARUDHA&fontSize=90&fontAlignY=45&fontColor=00FF9D&desc=Code%20in%20the%20Shadows&descAlignY=65&descSize=25&descColor=00FF9D">
+    <img src="https://capsule-render.vercel.app/api?type=soft&color=0A0A0A&height=220&section=header&text=GHARUDHA&fontSize=90&fontAlignY=45&fontColor=00FF9D&desc=Code%20in%20the%20Shadows&descAlignY=65&descSize=25&descColor=00FF9D" alt="Header">
   </picture>
 
   <h2>👁️‍🗨️ In the shadows of the code...</h2>
@@ -11,20 +11,15 @@
   <!-- Typing Animation -->
   <img src="https://readme-typing-svg.demolab.com/?lines=Full-Stack+Developer;Problem+Solver+in+the+Dark;Crafting+Digital+Realities;From+Jakarta+with+Code;Always+one+step+ahead&font=Fira+Code&center=true&width=700&height=50&color=00FF9D&vCenter=true&pause=1000&size=28" alt="Typing SVG" />
 
-  <br><br>
-
-  **Saya adalah seorang developer yang percaya bahwa kode terbaik lahir dari keheningan dan ketelitian.**
-
 </div>
 
 ---
 
-### 🜁 Tentang Saya
+### 🜁 About Me
 
-- 🌌 Berbasis di **Jakarta**, Indonesia
-- 🔍 Spesialisasi di **backend**, **system design**, dan **performance optimization**
-- 🛠️ Saya suka membangun sistem yang **tangguh**, **aman**, dan **elegan**
-- 📡 Saat ini sedang menyelidiki dunia **distributed systems**, **cloud infrastructure**, dan **AI-assisted development**
+- 🔍 Specializing in **backend**, **system design**, and **performance optimization**
+- 🛠️ I enjoy building systems that are **robust**, **secure**, and **elegant**
+- 📡 Currently exploring the realms of **distributed systems**, **cloud infrastructure**, and **AI-assisted development**
 
 > "The quieter you become, the more you can hear."
 
@@ -59,8 +54,6 @@
 ### 🐍 Contribution Activity
 
 ![Snake Animation](https://github.com/USERNAME_KAMU/USERNAME_KAMU/blob/output/github-contribution-grid-snake.svg)
-
-*(Snake ini akan otomatis update jika kamu setup GitHub Action)*
 
 ---
 
